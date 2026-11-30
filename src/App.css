@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+.pagina {
+  font-family: 'Press Start 2P', cursive;
+  background-color: #0474be;
+  color: #e71ce7;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 12px;
+  box-sizing: border-box;
+  -webkit-text-stroke: 0.5px black;
+}
+
+.conteudo {
+  max-width: 480px;
+  width: 100%;
+}
+
+.titulo {
+  text-align: center;
+  margin: 0 0 20px 0;
+}
+
+.area-busca {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.campo-busca {
+  flex: 1 1 180px;
+  min-width: 160px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #d705eb;
+  font-size: 14px;
+  font-family: 'Press Start 2P', cursive;
+}
+
+.botao-buscar {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background-color: #ffffff;
+  color: #b41a93;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  -webkit-text-stroke: 0.5px black;
+}
+
+.sugestoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  margin-top: -10px;
+  margin-bottom: 20px;
+}
+
+.sugestao {
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: none;
+  background-color: #f0e6e8;
+  color: #805159;
+  font-size: 14px;
+  cursor: pointer;
+  text-transform: capitalize;
+}
+
+.carregando {
+  text-align: center;
+  color: #7fd3ff;
+  font-size: 18px;
+}
+
+.erro {
+  text-align: center;
+  color: #ffb3b3;
+  font-size: 18px;
+  font-weight: bold;
+  -webkit-text-stroke: 0.5px black;
+}
+
+.cartao {
+  background-color: #ffffff;
+  color: #333333;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.cartao-titulo {
+  text-transform: capitalize;
+  margin: 0 0 8px 0;
+}
+
+.imagem-pokemon {
+  width: 160px;
+  height: 160px;
+  display: block;
+  margin: 0 auto;
+  image-rendering: pixelated;
+}
+
+.info {
+  margin: 6px 0;
+}
